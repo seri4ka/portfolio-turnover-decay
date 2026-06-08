@@ -1,0 +1,13 @@
+Item,Value
+Data source,Binance API
+Market,USDT-denominated perpetual futures
+Frequency,Hourly
+Full raw sample,2019-09-08--2024-04-02
+Empirical sample,2021-01-01--2024-04-02
+Time zone,UTC
+Initial universe,241
+Retained universe,71
+Coverage filter,Raw close-price coverage >= 99%
+Liquidity pre-filter,Top 80 by median quote volume before final missing-value removal
+Minimum retained median quote volume,5.519682e+05
+Missing-value policy,Forward-fill isolated missing close prices for at most 3 hours; drop symbols with remaining missing close prices

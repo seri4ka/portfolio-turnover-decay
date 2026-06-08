@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.env
+.venv/
+venv/
+
+.DS_Store
+*.log
+
+# Local raw/processed data caches
+# Keep directory placeholders.
+data/raw/*
+!data/raw/.gitkeep
